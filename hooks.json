@@ -1,0 +1,19 @@
+{
+  "model-telemetry-tracker": {
+    "enabled": true,
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "node ./hooks/antigravity-hook.js --session-start",
+        "timeout": 5
+      }
+    ],
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "node ./hooks/antigravity-hook.js",
+        "timeout": 5
+      }
+    ]
+  }
+}

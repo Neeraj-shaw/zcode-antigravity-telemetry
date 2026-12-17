@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Model Telemetry Footer</title>
+  <style>
+    @font-face {
+      font-family: 'Terminal';
+      src: local('Terminal'), local('Courier New'), local('Consolas'), local('monospace');
+    }
+    body {
+      margin: 0;
+      padding: 6px 16px;
+      background: transparent;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      user-select: none;
+    }
+    .telemetry-bottom-strip {
+      display: inline-flex;
+      align-items: center;
+      gap: 32px;
+      font-family: 'Terminal', monospace, 'Courier New';
+      font-size: 11.5px;
+      color: #94a3b8;
+    }
+    .telemetry-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .icon-svg {
+      width: 13px;
+      height: 13px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 1.6;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+  </style>
+</head>
+<body>
+  <div class="telemetry-bottom-strip">
+    <div class="telemetry-item" title="Output Throughput">
+      <svg class="icon-svg" viewBox="0 0 24 24"><path d="m12 14 4-4"/><path d="M3.34 19a10 10 0 1 1 17.32 0"/></svg>
+      <span id="m-tps">1259 tok/s</span>
+    </div>
+    <div class="telemetry-item" title="Prompt Cache Hit Rate">
+      <svg class="icon-svg" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5V19A9 3 0 0 0 21 19V5"/><path d="M3 12A9 3 0 0 0 21 12"/></svg>
+      <span id="m-cache">Cache hit 77%</span>
+    </div>
+    <div class="telemetry-item" title="Context Window Usage">
+      <svg class="icon-svg" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" stroke-dasharray="56.5" stroke-dashoffset="54.8" /></svg>
+      <span id="m-ctx">40k (8.4%)</span>
+    </div>
+  </div>
+</body>
+</html>

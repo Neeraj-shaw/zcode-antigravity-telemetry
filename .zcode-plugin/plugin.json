@@ -1,0 +1,39 @@
+{
+  "name": "zcode-antigravity-telemetry",
+  "version": "1.1.0",
+  "description": "DeepSeek-Harness-style universal telemetry for ZCode and Antigravity: native composer strip & automatic footer displaying model latency, tokens/sec, context window %, and cache hit rate in Terminal font.",
+  "author": {
+    "name": "Neeraj-shaw"
+  },
+  "skills": "./skills",
+  "extension": {
+    "engines": {
+      "zcode": "^1.0.0"
+    },
+    "main": "./extension.js",
+    "activationEvents": [
+      "onAvailable"
+    ],
+    "contributes": {
+      "commands": [
+        {
+          "id": "telemetry-hud",
+          "title": "Toggle Model Telemetry"
+        }
+      ]
+    }
+  },
+  "slots": {
+    "composer.status": [
+      {
+        "id": "telemetry-hud",
+        "title": "Model Telemetry",
+        "icon": "terminal",
+        "order": 1,
+        "target": {
+          "command": "telemetry-hud"
+        }
+      }
+    ]
+  }
+}

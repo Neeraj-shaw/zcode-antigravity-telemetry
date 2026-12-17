@@ -1,0 +1,27 @@
+{
+  "name": "zcode-antigravity-telemetry",
+  "version": "1.1.0",
+  "description": "Universal native telemetry plugin for Google Antigravity and ZCode. Displays model latency (TTFT & total), tokens per second, context window %, and cache hit rate in Terminal font.",
+  "main": "src/telemetry-engine.js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Neeraj-shaw/model-telemetry.git"
+  },
+  "scripts": {
+    "test": "node --test test/telemetry.test.js",
+    "mcp": "node src/mcp-server.js"
+  },
+  "keywords": [
+    "antigravity",
+    "zcode",
+    "telemetry",
+    "latency",
+    "tokens-per-second",
+    "context-window",
+    "cache-rate",
+    "terminal-font",
+    "subagents"
+  ],
+  "author": "Neeraj-shaw",
+  "license": "Apache-2.0"
+}

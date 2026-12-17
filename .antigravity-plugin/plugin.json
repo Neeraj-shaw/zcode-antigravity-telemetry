@@ -1,0 +1,12 @@
+{
+  "name": "zcode-antigravity-telemetry",
+  "version": "1.1.0",
+  "description": "DeepSeek-Harness-style universal telemetry plugin for Antigravity and ZCode. Natively displays model latency, tokens/sec, context window %, and cache hit rate in Terminal font.",
+  "author": "Neeraj-shaw",
+  "mcp_config": "mcp_config.json",
+  "hooks": "hooks.json",
+  "rules": "rules/AGENTS.md",
+  "skills": [
+    "skills/model-telemetry"
+  ]
+}

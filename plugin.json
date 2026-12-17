@@ -1,0 +1,27 @@
+{
+  "name": "zcode-antigravity-telemetry",
+  "displayName": "Universal Model Telemetry",
+  "version": "1.1.0",
+  "description": "DeepSeek-Harness-style universal telemetry plugin for Antigravity and ZCode. Natively displays model latency (TTFT & total), tokens per second (tok/s), context window %, and cache hit rate using the Terminal font and specialized subagents.",
+  "author": {
+    "name": "Neeraj-shaw",
+    "url": "https://github.com/Neeraj-shaw"
+  },
+  "homepage": "https://github.com/Neeraj-shaw/model-telemetry",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Neeraj-shaw/model-telemetry"
+  },
+  "license": "Apache-2.0",
+  "keywords": [
+    "antigravity",
+    "zcode",
+    "telemetry",
+    "tokens-per-second",
+    "cache-rate",
+    "context-window",
+    "latency",
+    "terminal-font",
+    "subagents"
+  ]
+}

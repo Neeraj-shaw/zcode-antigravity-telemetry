@@ -1,0 +1,22 @@
+{
+  "name": "model-telemetry-marketplace",
+  "description": "Universal DeepSeek-Harness-style telemetry plugin for ZCode and Antigravity.",
+  "plugins": [
+    {
+      "name": "zcode-antigravity-telemetry",
+      "source": "./",
+      "version": "1.1.0",
+      "description": "DeepSeek-Harness-style universal telemetry for ZCode and Antigravity: native composer strip & automatic footer displaying model latency, tokens/sec, context window %, and cache hit rate in Terminal font.",
+      "displayName": "Universal Model Telemetry",
+      "displayName_i18n": {
+        "en-US": "Universal Model Telemetry",
+        "zh-CN": "通用模型遥测 (Model Telemetry)"
+      },
+      "description_i18n": {
+        "en-US": "Displays live model latency, tok/s, context window %, and cache hit rate natively in Terminal font.",
+        "zh-CN": "在 ZCode 与 Antigravity 中原生显示模型延迟、tok/s、上下文窗口与缓存命中率（Terminal 字体）。"
+      },
+      "category": "developer-tools"
+    }
+  ]
+}

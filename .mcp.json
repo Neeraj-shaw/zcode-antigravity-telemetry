@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "universal-model-telemetry": {
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/src/mcp-server.js"
+      ],
+      "env": {
+        "TELEMETRY_FONT": "Terminal",
+        "NODE_ENV": "production"
+      }
+    }
+  }
+}

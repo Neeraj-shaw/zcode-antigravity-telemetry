@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "universal-model-telemetry": {
+      "command": "node",
+      "args": [
+        "src/mcp-server.js"
+      ],
+      "env": {
+        "TELEMETRY_FONT": "Terminal",
+        "NODE_ENV": "production"
+      }
+    }
+  }
+}
